@@ -3,8 +3,17 @@
 The map of session notes. One line per note, newest first. Keep the current-state block accurate;
 it is the first thing a new session reads.
 
-## Current state (2026-11-16)
+## Current state (2026-12-02)
 
+- (2026-12-02) The public evals' keys read against our runs, and a benchmark master plan (`notes/2026-12-02-1630-benchmark-keys-and-master-plan.md`, branch
+  `benchmark-master-plan`, docs only): three of the six public scBench evals read against our baseline's
+  transcripts and the published answers. T04a's and Tapestri's keys are disputed by every one of
+  our replicates on facts about the data, and NRM01's passes are by convention inside a fragile
+  band; an agent's reading, nothing re-run, not audited. Filed as
+  `spec/plans/benchmark-master-plan.md` (proposed, not accepted), rows L210 to L219: planted
+  tasks as the primary measurement, the gate measured with no agent, model swap, answerable and
+  unanswerable twins, behaviour rates, the Latch evals as one audited leg. Next: the owner
+  accepts or amends it, then his audit of the keys (L210) and the baseline's tools (L217).
 - (2026-11-16) An added input the engine cannot read (`notes/2026-11-16-1301-added-input-unreadable.md`, branch
   `open-mode-added-input-defect`, docs only): six gzipped CSVs added with `inputs add --type table`
   broke every `exec` of the ROSC Xenium open project (engine 0.2.44). Reproduced on the toy; filed
@@ -490,6 +499,7 @@ it is the first thing a new session reads.
 
 ## Notes
 
+- `2026-12-02-1630-benchmark-keys-and-master-plan.md` — no code: how a Latch eval is built; T04a, Tapestri and NRM01 read against our baseline's transcripts and the published answers (two keys disputed, one convention; unverified); the baseline's 27 tools against Latch's four; AMORA's question-keyed solvers checked in its code; `benchmark-master-plan.md` proposed with rows L210 to L219.
 - `2026-11-16-1301-added-input-unreadable.md` — a defect report, no code: a gzipped table added to an open project breaks every `exec` (ROSC, 0.2.44); reproduced on the toy with the traceback; the owner's findings checked (the crash is in `evidence_tables_for`, and `exec` binds added inputs against design 2.3); `spec/plans/added-input-unreadable.md`, L199 to L204.
 - `2026-11-12-1315-reviews-delivery-sessions.md` — L37's delivery half on the owner's ruling (review documents in `deliver/<run>/reviews/`, before the delivery is recorded, under `index.json`'s hash) and the `session` run event that names every operator session that changes a run.
 - `2026-11-11-1935-wave3-correctness.md` — L106 (read-only Action values, the hash checked before write and job), L37 (`review --export` and the revise skill), K4 (newest change, `board --watch`), L80 (the institutional list, a known-good row per release); K3 left open.
